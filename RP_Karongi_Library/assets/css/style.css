@@ -1,0 +1,6 @@
+body { background-color: #f8fafc; }
+.navbar .nav-link.active, .navbar .nav-link:hover { text-decoration: underline; }
+.hover-lift { transition: transform .2s ease, box-shadow .2s ease; }
+.hover-lift:hover { transform: translateY(-3px); box-shadow: 0 0.5rem 1rem rgba(0,0,0,.15); }
+.footer { font-size: 0.95rem; }
+.btn-primary { box-shadow: 0 0.25rem 0.5rem rgba(13,110,253,.35); }
